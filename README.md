@@ -465,7 +465,7 @@ curl "http://localhost:29191/api/dsif/search?q=test"
 
 ## License
 
-Apache License 2.0
+MIT
 
 ## Contributing
 
